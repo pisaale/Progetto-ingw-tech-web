@@ -1,0 +1,39 @@
+# --- Dipendenze (pesantissime, si reinstallano col comando install) ---
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Cartelle di build / compilazione ---
+dist/
+build/
+out/
+target/
+*.class
+*.jar
+
+# --- Segreti e configurazioni locali (MAI su GitHub!) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Database locali di sviluppo / file temporanei ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Log ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# --- File di sistema operativo e editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
