@@ -3,6 +3,8 @@ import dotenv from 'dotenv';
 import express, { Request, Response } from 'express';
 import { sequelize } from './models';
 import authRoutes from './routes/authRoutes';
+import squadreRoutes from './routes/squadreRoutes';
+import invitiRoutes from './routes/invitiRoutes';
 
 dotenv.config({ path: path.resolve(__dirname, '../.env'), quiet: true });
 
@@ -16,6 +18,8 @@ app.get('/', (_req: Request, res: Response) => {
 });
 
 app.use('/auth', authRoutes);
+app.use('/squadre', squadreRoutes);
+app.use('/inviti', invitiRoutes);
 
 /**
  * Verifies the PostgreSQL connection and synchronizes models before starting the Express HTTP server.
